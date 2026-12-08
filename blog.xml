@@ -10,7 +10,36 @@
 <atom:link href="https://exeresearch.com/blog.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.8.27</generator>
-<lastBuildDate>Mon, 04 May 2026 04:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Large Report-out Meetings are the Worst</title>
+  <dc:creator>Emilio Xavier Esposito</dc:creator>
+  <link>https://exeresearch.com/posts/UghMeetings/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p><img src="https://exeresearch.com/posts/UghMeetings/arch_long.webp" class="float-right rounded-project shadowed img-fluid"></p>
+<p>I have an every-other-week meeting that brings together people from several disparate units to provide a general overview of what is happening. On the surface, it sounds like a good idea. The execution is infuriating. The afternoon before the meeting, everyone receives an email from one of the regular presenters with updates about their unit. Shortly after, we receive an email with an agenda or asking for items to be presented. The meeting happens within 24 hours.</p>
+<p>The meeting has the same rhythm each time. The person who sent their report the day before reads it aloud to everyone. Leadership asks the same questions from the last meeting. The next group presents their update. If there is one. Leadership asks the same questions they always ask. This continues until the agenda is complete. The only reason I kinda pay attention is to see if anything changes. It hasn’t in over two years.</p>
+<p>This meeting should really be a collection of short videos – one from each group – sent out the morning before the meeting. Each group produces a short 2-5 minute video. (This shouldn’t be hard. We all know how to use the video conferencing systems and should be able to figure out how to record a video for distribution. If you don’t, ask Google, ChatGPT, or your IT person.) Instead of everyone attending the meeting, everyone watches the videos. The meeting is still scheduled for the normal time, but instead of listening to people talk, everyone gets to ask questions. When the questions are done, the meeting is over.</p>
+<p>People will point out the likely flaw. “What if no one watches the videos?” “What if there are no questions?” “People are too busy to watch the videos, so it is better to have them attend a scheduled meeting.” If no one is watching the videos and no one has any questions, there is likely little interest in what is being presented, or they are overworked.</p>
+<p>Instead, we should treat the videos like a buffet and let participants decide how they want to engage. Watch the videos that interest you at 2x speed, drop questions in the chat to give the presenters a heads-up, and be done in 15 to 30 minutes. At the meeting, the presenters can answer chat questions, and the meeting can end quickly. Those that don’t come to the meeting can use the chat as a Q&amp;A with the expectation that the questions posted by a specific time will be addressed within 24 hours.</p>
+<p>The available technology enables us to work in ways that embrace autonomy and creativity by developing solutions that fit our needs. Any of these options are better than our current <em>status quo</em>.</p>
+<p>We’ve outgrown the report-out meetings of the 1980s.</p>
+
+
+
+ ]]></description>
+  <category>higher education</category>
+  <category>analytics leadership</category>
+  <guid>https://exeresearch.com/posts/UghMeetings/</guid>
+  <pubDate>Tue, 08 Dec 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://exeresearch.com/posts/UghMeetings/arch_short.webp" medium="image" type="image/webp"/>
+</item>
 <item>
   <title>Building a Love Letter</title>
   <dc:creator>Emilio Xavier Esposito</dc:creator>
